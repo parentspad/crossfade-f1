@@ -1,5 +1,7 @@
 # Crossfade F1 — Event Media Collection
 
+Project home: [Notion](https://app.notion.com/p/43a98d6f339d8158ab91d97d42bf22fa)
+
 **A SimpleQuick Solutions design tool, for Crossfade Design.**
 
 Live at **https://crossfadef1.parentspad.com**
